@@ -37,6 +37,9 @@ I started gardening in 2026 for the first time because I inherited a small raise
     <li>
         <b>July 27</b>: 122g tomato harvest today, bringing our total to more than 200g this season! 🍅
     </li>
+    <li>
+        <b>October 1</b>: I didn't top the tomato plants because that would have cut off all the fruit that only ever grew on the ends of the plants, but this was basically the end of the growing season anyway. The plants didn't get enough sun after this date to really ripen more than a couple fruits anyways. 
+    </li>
 </ul>
 <h3>Matt's Wild Cherry Tomatoes: ★ ★ ☆ ☆ ☆</h3>
 <img style="float: right; margin-left: 1em; width: 35%;" src="/graphics/gardening/7-27-tomatoes.jpg" alt="a bowl of cherry tomatoes" title="ripe Matt's Wild Cherry Tomatoes | taken: July 27, 2026">
