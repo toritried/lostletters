@@ -44,23 +44,26 @@ image:
             </td>
         </tr>
         <tr>
-            <th class="tg-0pky" title="date">🗓️ 26.11.01</th>
-            <th class="tg-0pky" title="digitally playing">💻 <a target="_blank" href="http://dragcave.net/">Dragon Cave</a></th>
-            <th class="tg-0pky" title="drinking">🥛 protein milk</th>
+            <th class="tg-0pky" title="date">🗓️ 26.11.23</th>
+            <th class="tg-0pky" title="surfing">💻 <a target="_blank" href="https://thetraindoctor.com/ho-scale-vs-n-scale-which-should-i-choose">HO or N model trains</a></th>
+            <th class="tg-0pky" title="drinking">🥛 Be Amazing double blueberry protein shake</th>
         </tr>
         <tr>
-            <td class="tg-0pky" title="time">⌚ 9:09am</td>
-            <td class="tg-0pky" title="feeling">😴 sleepy</td>
-            <td class="tg-0pky" title="eating">🌶️ vegan chili</td>
+            <td class="tg-0pky" title="time">⌚ 1:48pm</td>
+            <td class="tg-0pky" title="feeling">🎄 festive</td>
+            <td class="tg-0pky" title="eating">🍳 Philz Plant-Powered Sandwich</td>
         </tr>
         <tr>
-            <td class="tg-0pky" title="listening to" colspan="3">🎵 <a target="_blank" href="https://www.youtube.com/watch?v=-vCdmd99Cx8">Good Life by Sammy Rae & The Friends</a></td>
+            <td class="tg-0pky" title="listening to" colspan="3">🎵 <a target="_blank" href="https://www.youtube.com/watch?v=RQxOdTJcw1A">Merry Christmas Mr. Lawrence by R Sakamoto</a></td>
         </tr>
         <tr>
-            <td class="tg-0pky" title="watching" colspan="3">📺 Chihayafuru (anime, subbed)</td>
+            <td class="tg-0pky" title="watching" colspan="3">📺 <a target="Blank" href="https://www.youtube.com/playlist?list=PLuKg-Whduhkn1YLm9lvP_7lPRmRknpIyA">Dimension 20: A Starstruck Odyssey (season 1)</a></td>
         </tr>
         <tr>
-            <td class="tg-0pky" title="reading" colspan="3">📖 <a target="_blank" href="https://en.wikipedia.org/wiki/Samhain">History of Samhain on Wikipedia</a></td>
+            <td class="tg-0pky" title="reading" colspan="3">📖 <a href="/books/adult-braces/">Adult Braces by Lindy West</a></td>
+        </tr>
+        <tr>
+            <td class="tg-0pky" title="knitting" colspan="3">🧶 <a href="/fiber-arts/">Musselburgh hats by Ysolda Teague</a></td>
         </tr>
     </tbody>
 </table>
