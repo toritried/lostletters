@@ -8,7 +8,25 @@ description: Fiber art creations
 image: /graphics/crafting/under-the-quilt-socks.png
 ---
 It's hard to explain just how important knitting is to me. Through the art form, I've made tons of friends, created custom-fit garments to overcome fast fashion frustrations, practiced patience and slow living, and so much more. This page is a collection of some of my projects (though I've made hundreds of knitted objects over the two decades I've been practicing on-and-off). Although knitting is my favorite, I occasionally branch out into sewing and crochet, which will also be featured here. 
-<h1 style="display: flex; justify-content: center;">Trompe le Monde Socks by Summer Lee</h1>
+<h1 style="display: flex; justify-content: center;">Musselburgh by Ysolda Teague</h1>
+<div class="two-col">
+    <div>
+        <img src="/graphics/crafting/musselburgh2.png" alt="a pale hand with blue nail polish holds a green to blue ombre beanie with a brown brim" title="Musselburgh by Ysolda Teague" style="display: block; margin: auto;">
+        <img src="/graphics/crafting/musselburgh1.png" alt="the crown of an antique rose-colored beanie" title="Musselburgh by Ysolda Teague" style="display: block; margin: auto;">
+    </div>
+    <div>
+        I finally knit maybe the most popular knit hat pattern on Ravelry! I knit these two quick hats for my in-laws as Christmas gifts since they'll be visiting us for the holidays in a much colder climate than what they're used to. Each hat worked up in four days of pretty consistent knitting, so I'd consider this pattern to be simple and rewarding. I love that there was no purling involved at all. My gauge got a little loosey goosey on the bodies of these hats at times, so I think there is a little bit of rowing out, but neither of my in-laws are serious knitters, so I doubt they'll notice even if I did go through the trouble of blocking these superwash accessories.
+        <br>
+        <br>
+        I was able to knit 75% of these hats from stash (including one leftover skein from my catkin caplet that I'm realizing I forgot to document here), so I consider this a cheap win. The green, blue, and brown beanie was knit from <a target="_blank" href="https://urthyarns.com/">Urth Yarn</a> that claims to plan a tree in Africa to restore degraded land and unlock prosperity through regenerative farming in partnership with Trees for the Future for every skein purchased. I used two skeins of 50g each to make that hat, so I'm sure the recipient will feel extra chuffed by the good their hat is doing.
+        <br>
+        <br>
+        In terms of what I did for these two hats, I stuck with size 3 needles for a 7-stitch per inch gauge for the Adult Medium size and used the <a target="_blank" href="https://blog.tincanknits.com/2012/05/25/pinhole-cast-on-tutorial/">Pinhole Cast-on by Tin Can Knits</a>. I worked the beginning and end on two circulars, but knit the body of the hat on a single 16 in circular needle, which was perfect to zoom around in circles for a couple days.
+        <br>
+        <br>
+        When I have the chance to buy another just-for-fun single skein of irresistible clown barf colored yarn, I will have to knit myself one of these hats even if a speckled, multi-colored mess of a hat will ruin my nonexistent aesthetic. The brim is quadruple-layered, so even though it's knit, I feel like it'll stand up to the rough winter winds and I'll actually use this accessory unlike my single-layer but gorgeous bulky weight beanie knit out of some spectacular single-ply malabrigo rasta yarn. 
+    </div>
+</div><h1 style="display: flex; justify-content: center;">Trompe le Monde Socks by Summer Lee</h1>
 <div class="two-col">
     <div>
         <img src="/graphics/crafting/Trompe-le-Monde-Sock.png" alt="a neon green, high-calf sock with slipped stitches that interrupt stripes of speckled blue yarn" title="Trompe le Monde Socks by Summer Lee" style="display: block; margin: auto;">
