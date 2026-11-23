@@ -7,10 +7,10 @@ cover: starving-saints.jpg
 title: "The Starving Saints"
 author: Caitlin Starling
 year: 2025
-status: Reading #"Finished", "Reading", "Queued", "Interested", "Abandoned"
+status: Abandoned #"Finished", "Reading", "Queued", "Interested", "Abandoned"
 start: 2026-03-16
 end: 
-rating: ★ ★ ★ ★ ☆
+rating: ★ ★ ★ ☆ ☆
 format: audiobook
 description: a review of {{ book.title }}
 ---
@@ -19,3 +19,5 @@ This book has an aptly slow start: a beleagured populace is under prolonged sieg
 Ser Voyne and the Constant Lady, Phosyne, a heretical sorcerer/alchemist need to figure out the mystery behind the sudden turn of luck. There is also a serving girl named Treila who harbors a secret hatred for Ser Voyne, but also a desire to escape the castle walls. 
 
 So far the characters are quite memorable. I hope the pace quickens.
+
+Final Note: My friend read this book and said it devolves into an incoherent mess that I wouldn't enjoy, and I trust them, so I won't finish this book. Marking it as abandoned/DNF.
