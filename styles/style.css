@@ -899,31 +899,10 @@ img.masto-img {
 }
 .updoot {
   border: 1px solid var(--color-primary-a90);
-  border-radius: .4em;
   padding: .1em .2em;
   cursor: pointer;
   background-color: var(--color-primary-a10);
   color: var(--color-primary-a60);
-}
-open-heart {
-  border: 1px solid var(--color-primary-a90);
-  border-radius: .4em;
-  padding: .1em .2em;
-  cursor: pointer;
-  background-color: var(--color-primary-a10);
-  color: var(--color-primary-a60);
-}
-open-heart:not([disabled]):hover,
-open-heart:not([disabled]):focus {
-  border-color: var(--color-primary-a90);
-  align-items: center;
-  cursor: pointer;
-}
-open-heart[disabled] {
-  cursor: not-allowed;
-}
-open-heart[count]:not([count="0"])::after {
-  content: attr(count);
 }
 
 /* neatstats counter*/
