@@ -46,25 +46,8 @@ image:
                     <div id="continueReading">
                         <i><a href="{{ site.posts.first.url }}">continue reading...</a></i>
                     </div>
-                    <div id="react">
-                        <!-- reactions by https://www.benji.dog/articles/interactions-or-reactions/ -->
-                        <open-heart href="https://corazon.sploot.com?id=https://lostletters.neocities.org{{ site.posts.first.url }}" emoji="❤️">❤️</open-heart>
-                        <!-- if you want more than one emoji, add another one of ^^^ and change the emoji value -->
-                        <!-- load webcomponent -->
-                        <script src="https://unpkg.com/open-heart-element" type="module"></script>
-                        <!-- when the webcomponent loads, fetch the current counts for that page -->
-                        <script>
-                            window.customElements.whenDefined('open-heart').then(() => {
-                            for (const oh of document.querySelectorAll('open-heart')) {
-                                oh.getCount()
-                            }
-                            })
-                            // refresh component after click
-                            window.addEventListener('open-heart', e => {
-                            e && e.target && e.target.getCount && e.target.getCount()
-                            })
-                        </script>
-                    </div>
+                    <script src="https://neatstats.net/updoot.js" defer></script>
+                    <span class="updoot" data-emoji="❤️" data-page="{{ site.posts.first.url }}"></span>
                 </div>
             </article>
         </div>

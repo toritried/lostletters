@@ -6,6 +6,10 @@
   font-family: "DIEDIEDIE";
   src: url("/fonts/DIEDIEDIE.TTF") format("truetype");
 }
+@font-face {
+  font-family: "pixel";
+  src: url("/fonts/04B_03__.ttf") format("truetype");
+}
 
 body {
   background-color: #000;
@@ -888,6 +892,19 @@ img.masto-img {
   display: flex;
   justify-content: space-between;
 }
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.updoot {
+  border: 1px solid var(--color-primary-a90);
+  border-radius: .4em;
+  padding: .1em .2em;
+  cursor: pointer;
+  background-color: var(--color-primary-a10);
+  color: var(--color-primary-a60);
+}
 open-heart {
   border: 1px solid var(--color-primary-a90);
   border-radius: .4em;
@@ -907,4 +924,34 @@ open-heart[disabled] {
 }
 open-heart[count]:not([count="0"])::after {
   content: attr(count);
+}
+
+/* neatstats counter*/
+:root { --ink-3: #FF4FD8; }
+.neatstats-button {
+  border-color: rgb(211, 211, 211);
+  height: 29px; 
+  width: 86px; 
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border-style: outset; 
+  color: black;
+  vertical-align: top;
+  font-family: 'pixel';
+  font-size: 8px;
+  line-height: 1.1em;
+  text-shadow: -1px 0 #ffffff, 0 1px #ffffff, 1px 0 #ffffff, 0 -1px #ffffff;
+  background: /* animated grid bg from https://text-effects.colorion.co/effects/blueprint-text-effect/ */
+    linear-gradient(90deg, color-mix(in srgb, var(--ink-3) 22%, transparent) 1px, transparent 1px),
+    linear-gradient(0deg, color-mix(in srgb, var(--ink-3) 18%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--ink-3) 42%, transparent), transparent 35% 65%, color-mix(in srgb, var(--ink-3) 42%, transparent));
+  background-size: 12px 12px, 12px 12px, 240% 100%;
+  background-position: 0 0, 0 0, 100% 0;
+  border: 1px solid color-mix(in srgb, var(--ink-3) 42%, transparent);
+  box-shadow: inset 0 0 18px color-mix(in srgb, var(--ink-3) 18%, transparent);
+  animation: fx-blueprint 4s linear infinite;
+}
+@keyframes fx-blueprint {
+  to { background-position: 24px 0, 0 24px, -100% 0; }
 }
