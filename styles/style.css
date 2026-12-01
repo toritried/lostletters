@@ -1,3 +1,4 @@
+@import url('https://fonts.cdnfonts.com/css/04b03');
 @font-face {
     font-family: "alagard"; /* credit: https://www.dafont.com/alagard.font */
     src: url("/fonts/alagard.woff") format("woff");
@@ -5,10 +6,6 @@
 @font-face {
   font-family: "DIEDIEDIE";
   src: url("/fonts/DIEDIEDIE.TTF") format("truetype");
-}
-@font-face {
-  font-family: "pixel";
-  src: url("/fonts/04B03.ttf") format("truetype");
 }
 
 body {
@@ -917,7 +914,7 @@ img.masto-img {
   border-style: outset; 
   color: black;
   vertical-align: top;
-  font-family: 'pixel';
+  font-family: '04b03';
   font-size: 8px;
   line-height: 1.1em;
   text-shadow: -1px 0 #ffffff, 0 1px #ffffff, 1px 0 #ffffff, 0 -1px #ffffff;
