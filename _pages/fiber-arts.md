@@ -8,7 +8,24 @@ description: Fiber art creations
 image: /graphics/crafting/under-the-quilt-socks.png
 ---
 It's hard to explain just how important knitting is to me. Through the art form, I've made tons of friends, created custom-fit garments to overcome fast fashion frustrations, practiced patience and slow living, and so much more. This page is a collection of some of my projects (though I've made hundreds of knitted objects over the two decades I've been practicing on-and-off). Although knitting is my favorite, I occasionally branch out into sewing and crochet, which will also be featured here. 
-<h1 style="display: flex; justify-content: center;">Musselburgh by Ysolda Teague</h1>
+<h1 style="display: flex; justify-content: center;">Sophie Hood by PetiteKnit</h1>
+<div class="two-col">
+    <div>
+        <img src="/graphics/crafting/sophie-hood.png" alt="a beige knitted garter stitch hood with a scarf component wrapped around the neck" title="Sophie Hood by PetiteKnit" style="display: block; margin: auto;">
+    </div>
+    <div>
+        I needed to find a new project for this WOOLFOLK FAR yarn that had been sitting in stash since December 11, 2024. It's ridiculously soft thanks to the merino being 17.5 microns, which is close to cashmere (14-17 microns). I originally bought the yarn to make a Jose Hood, but I think my gauge was off when I was knitting it because the meterage of my yarn wasn't working out to be quite enough even though I definitely purchased enough yarn. 
+        <br>
+        <br>
+        People say it develops pills in sweater form, so I'm glad I only purchased an accessories amount of this yarn to knit a hood. The medium size of the Sophie Hood is much smaller than whatever I was knitting for the Jose Hood, so I ended up with a lot of yarn left over. I'm not sure what to do with it. Maybe a tiny sophie scarf for my partner?
+        <br>
+        <br>
+        During the construction, I used the same technique as the Sophie Scarf where I used a removable stitch marker to track the increase or decrease stitch, then counted the number of garter bumps to ensure I’m increasing correctly after a certain number of rows, then moving the st marker up to the next increase or decrease. If you divide the number of rows you need between increases by 2, that's the number of garter ridges you need to count between increase rows.
+        <br>
+        <br>
+        The <a target="_blank" href="https://www.youtube.com/watch?v=z8e251s14VY">mattress stitch tutorial on youtube from PetiteKnit</a> was somewhat confusing, but I tried my best and it looks pretty good in the end. I don't normally seam things, so I'm sure I'd be better with practice. At least managing the ends on my project was super simple. I tied a loose knot right up against the edge of the icord with the two ends anywhere I joined a new ball, then I pulled them through the icord so they'd be fixed in there with friction. I was really dreading that part of finishing, but it ended up being so simple. 
+    </div>
+</div><h1 style="display: flex; justify-content: center;">Musselburgh by Ysolda Teague</h1>
 <div class="two-col">
     <div>
         <img src="/graphics/crafting/musselburgh2.png" alt="a pale hand with blue nail polish holds a green to blue ombre beanie with a brown brim" title="Musselburgh by Ysolda Teague" style="display: block; margin: auto;">
@@ -26,7 +43,8 @@ It's hard to explain just how important knitting is to me. Through the art form,
         <br>
         When I have the chance to buy another just-for-fun single skein of irresistible clown barf colored yarn, I will have to knit myself one of these hats even if a speckled, multi-colored mess of a hat will ruin my nonexistent aesthetic. The brim is quadruple-layered, so even though it's knit, I feel like it'll stand up to the rough winter winds and I'll actually use this accessory unlike my single-layer but gorgeous bulky weight beanie knit out of some spectacular single-ply malabrigo rasta yarn. 
     </div>
-</div><h1 style="display: flex; justify-content: center;">Trompe le Monde Socks by Summer Lee</h1>
+</div>
+<h1 style="display: flex; justify-content: center;">Trompe le Monde Socks by Summer Lee</h1>
 <div class="two-col">
     <div>
         <img src="/graphics/crafting/Trompe-le-Monde-Sock.png" alt="a neon green, high-calf sock with slipped stitches that interrupt stripes of speckled blue yarn" title="Trompe le Monde Socks by Summer Lee" style="display: block; margin: auto;">
