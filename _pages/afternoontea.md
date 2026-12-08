@@ -503,6 +503,9 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
         <a target="_blank" href="https://badhtml.nekoweb.org/">
             <img src="/graphics/teahouse/teacup/badhtml-teacup.png" alt="a green teacup" title="made by Jesse"/>
         </a>
+        <a target="_blank" href="https://d3ssie.nekoweb.org/index.html">
+            <img src="/graphics/teahouse/teacup/d3ssie_rose_tea.png" alt="a pink teacup with darker pink rose outlines on it" title="made by dessie"/>
+        </a>
     </div>
     <br>
     <img src="/graphics/toy/emoticons/exclamation-point-pink-watercolor.gif">
