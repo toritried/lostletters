@@ -46,8 +46,6 @@ image:
                     <div id="continueReading">
                         <i><a href="{{ site.posts.first.url }}">continue reading...</a></i>
                     </div>
-                    <script src="https://neatstats.net/updoot.js" defer></script>
-                    <span class="updoot" data-emoji="❤️" data-page="{{ site.posts.first.url }}"></span>
                 </div>
             </article>
         </div>
