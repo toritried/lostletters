@@ -507,7 +507,7 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
             <img src="/graphics/teahouse/teacup/d3ssie_rose_tea.png" alt="a pink teacup with darker pink rose outlines on it" title="made by dessie"/>
         </a>
         <a target="_blank" href="https://lunarae.neocities.org/">
-            <img src="/graphics/teahouse/teacup/tea_lunarae.gif" alt="an ivory cup with gold guilding and brown liquid inside and a bobbing moon above" title="Tastes like communion wine & stardust - made by dessie"/>
+            <img src="/graphics/teahouse/teacup/tea_lunarae.gif" alt="an ivory cup with gold guilding and brown liquid inside and a bobbing moon above" title="Tastes like communion wine & stardust - made by rae"/>
         </a>
     </div>
     <br>
