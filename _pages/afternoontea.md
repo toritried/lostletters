@@ -506,6 +506,9 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
         <a target="_blank" href="https://d3ssie.nekoweb.org/index.html">
             <img src="/graphics/teahouse/teacup/d3ssie_rose_tea.png" alt="a pink teacup with darker pink rose outlines on it" title="made by dessie"/>
         </a>
+        <a target="_blank" href="https://lunarae.neocities.org/">
+            <img src="/graphics/teahouse/teacup/tea_lunarae.gif" alt="an ivory cup with gold guilding and brown liquid inside and a bobbing moon above" title="Tastes like communion wine & stardust - made by dessie"/>
+        </a>
     </div>
     <br>
     <img src="/graphics/toy/emoticons/exclamation-point-pink-watercolor.gif">
@@ -527,7 +530,7 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
         Create a pixel teacup with a transparent background to show off your style, and keep the cropping tight, so it aligns vertically with other cups. Animations are welcome! 
     </li>
     <li>
-        Post a message on my <a target="_blank" href="https://neocities.org/site/lostletters">Neocities Profile</a> or in my <a href="/guestbook/">guestbook</a> with a link to your pixel teacup + your URL, so I can upload it and link to your site from the gallery above. Feel free to include a description of how it tastes for mouse-over alt text. 
+        Post a message on my <a target="_blank" href="https://neocities.org/site/lostletters">Neocities Profile</a> or in my <a href="/guestbook/">guestbook</a> with a link to your pixel teacup + your URL, so I can upload it and link to your site from the gallery above. Feel free to include a description of how it tastes for mouse-over title text. 
         <img src="/graphics/toy/emoticons/letter-bear.gif">
     </li>
     <li>
