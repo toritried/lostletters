@@ -509,6 +509,9 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
         <a target="_blank" href="https://lunarae.neocities.org/">
             <img src="/graphics/teahouse/teacup/tea_lunarae.gif" alt="an ivory cup with gold guilding and brown liquid inside and a bobbing moon above" title="Tastes like communion wine & stardust - made by rae"/>
         </a>
+        <a target="_blank" href="https://d3ssie.nekoweb.org/index.html">
+            <img src="/graphics/teahouse/teacup/dessie_teacup_2.png" alt="a magenta teacup with black cat ears and a tail poking out of it" title="Tastes like fur - made by dessie"/>
+        </a>
     </div>
     <br>
     <img src="/graphics/toy/emoticons/exclamation-point-pink-watercolor.gif">
