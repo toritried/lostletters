@@ -154,6 +154,7 @@ User-agent: Shap-User
 User-agent: ShapBot
 User-agent: Sidetrade indexer bot
 User-agent: Spider
+User-agent: Tamis
 User-agent: TavilyBot
 User-agent: Terra Cotta
 User-agent: TerraCotta
