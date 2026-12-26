@@ -21,7 +21,7 @@ image:
             <br>
             <img src="/graphics/toy/emoticons/cellphone-watercolor.gif" alt="cellphone emoticon"> This website is <b>responsive and mobile-friendly</b> because >90% of internet users access the internet using a mobile phone (<a target="_blank" href="https://explodingtopics.com/blog/mobile-internet-traffic#percentage-of-mobile-traffic">learn more</a>), and <b>being vehemently mobile-hostile is ableist and classist</b> by willfully excluding folks who many not be able to easily access the web via other means.
             <br>
-            <img src="/graphics/toy/emoticons/hearts-2-watercolor.gif" alt="heart emoticon"> <b>There will never be auto-playing music</b> on this site because screen readers are critical to an inclusive web (<a target="_blank" href="https://accessibility.its.uconn.edu/auto-playing-media-and-multimedia/">learn more</a>).
+            <img src="/graphics/toy/emoticons/hearts-2-watercolor.gif" alt="heart emoticon"> <b>There will never be auto-playing music</b> on this site because screen readers are critical to an inclusive web (<a target="_blank" href="https://accessibility.its.uconn.edu/self-paced-learning/video-audio/#auto-play">learn more</a>).
             <br>
             <img src="/graphics/toy/emoticons/distracted-moomin.gif" alt="distracted moomin emoticon"> This site uses Javascript for the theme switcher, navigation, webmentions, tool tips, cursor effects, guestbook, blog post reactions, and more.
             <br>
