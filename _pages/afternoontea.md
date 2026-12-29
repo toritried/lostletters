@@ -512,6 +512,9 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
         <a target="_blank" href="https://d3ssie.nekoweb.org/index.html">
             <img src="/graphics/teahouse/teacup/dessie_teacup_2.png" alt="a magenta teacup with black cat ears and a tail poking out of it" title="Tastes like fur - made by dessie"/>
         </a>
+        <a target="_blank" href="https://b1ttersw33t.neocities.org">
+            <img src="/graphics/teahouse/teacup/b1ttersw33t-ButterTea.png" alt="a green and khaki cup sits on top of a small-fountain-like object. there is steam coming out of the cup." title="Tastes astes rich and salty - made by Bitter"/>
+        </a>
     </div>
     <br>
     <img src="/graphics/toy/emoticons/exclamation-point-pink-watercolor.gif">
