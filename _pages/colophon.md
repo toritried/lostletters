@@ -121,6 +121,7 @@ image:
     <hr>
     <h1>Milestones</h1>
     <ul>
+        <li>800 followers - 2026/12/25</li>
         <li>700 followers - 2026/07/13</li>
         <li>500 followers - 2025/03/07</li>
         <li>400 followers - 2024/09/05</li>
