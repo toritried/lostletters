@@ -40,6 +40,98 @@ image: /graphics/tarot/daily-march-25-2026.png
 </div>
 <div class="container">
     <div class="toy-flex-item" style="display: flex; align-items: center; flex-direction: column;">
+        <h2>December 30, 2026</h2>
+        <img src="/graphics/tarot/tarot-solar-wheel-2026.png" alt="The solar wheel spread featuring cards from The Wild Unknown tarot deck">
+    </div>
+    <div class="toy-flex-item">
+        <h2>XXXVI. THE SOLAR WHEEL</h2>
+        <ol>
+            <li>
+                <b>January</b> Five of Cups (reversed): realize all of the implications of your actions, finally appreciate lessons learned from experience
+            </li>
+            <li>
+                <b>February</b> Justice (reversed): living in denial, not willing to accept the consequences of your actions
+            </li>
+            <li>
+                <b>March</b> Judgement: self-evaluation, awakening, renewal, purpose, reflection, reckoning
+            </li>
+            <li>
+                <b>April</b> Ace of Cups: love, new feelings, emotional awakening, creativity, spirituality, intuition
+            </li>
+            <li>
+                <b>May</b> Four of Cups: apathy, contemplation, feeling disconnected, melancholy, boredom, indifference, discontent
+            </li>
+            <li>
+                <b>June</b> Magician: willpower, desire, being resourceful,, skill, ability, concentration, manifestation
+            </li>
+            <li>
+                <b>July</b> Son of Cups: artistic, introspective
+            </li>
+            <li>
+                <b>August</b> Son of Wands: charming, adventurous
+            </li>
+            <li>
+                <b>September</b> Mother/Queen of Wands (reversed): demanding, vengeful, low confidence, jealous, selfish, temperamental, bully
+            </li>
+            <li>
+                <b>October</b> Hanged Man: sacrifice, waiting, uncertainty, lack of direction, perspective, contemplation
+            </li>
+            <li>
+                <b>November</b> Star: hope, inspiration, positivity, faith, renewal, healing, rejuvenation
+            </li>
+            <li>
+                <b>December</b> Devil: oppression, addiction, obsession, dependency, excess, powerlessness, limitations
+            </li>
+            <li>
+                <b>mind</b> Wheel of Fortune (reversed): bad luck, lack of control, clinging to control, unwelcome changes, delays
+            </li>
+            <li>
+                <b>body</b> Five of Pentacles: hardship, loss, isolation, feeling abandoned, adversity, struggle, unemployment, alienation, disgrace
+            </li>
+            <li>
+                <b>soul</b> Four of Wands: community, home, celebrations, reunions, parties, gatherings, stability, belonging
+            </li>
+            <li>
+                <b>you before the start</b> Two of Pentacles: balancing resources, adaptation, resourcefulness, flexibility, stretching resources
+            </li>
+            <li>
+                <b>you after the end</b> High Priestess: unconscious, intuition, mystery, spirituality, higher power, inner voice
+            </li>
+        </ol>
+        I think it's particularly interesting to see the positive and negative vacillations in the months to come. This reading is not promising an easy year ahead. I will definitely be tested multiple times, but that's to be expected. I'll need to keep in mind that progress doesn't always appear to be linear, especially since I'm setting some really ambitious goals this year. I don't expect things to come easily. I'm starting out strong, having adapted to being more flexible and resourceful. I'll be finishing the year deeply intuitive and self-reflective. Card meanings from <a target="_blank" href="https://labyrinthos.co/blogs/tarot-card-meanings-list/">Labyrinthos</a>.
+    </div>
+</div><div class="container">
+    <div class="toy-flex-item" style="display: flex; align-items: center; flex-direction: column;">
+        <h2>December 30, 2026</h2>
+        <img src="/graphics/tarot/tarot-frozen-hearth-2026.png" alt="The frozen hearth spread featuring cards from The Wild Unknown tarot deck">
+    </div>
+    <div class="toy-flex-item">
+        <h2>XXXV. THE FROZEN HEARTH</h2>
+        <ol>
+            <li>
+                <b>what’s frozen/paused in your life?</b> Ace of Pentacles: new opportunities, resources, abundance, prosperity, security, stability, manifestation
+            </li>
+            <li>
+                <b>what’s dead/ending in your life?</b> Eight of Cups: abandonment, walking away, letting go, searching for truth, leaving behind
+            </li>
+            <li>
+                <b>where to look for solace?</b> Nine of Pentacles: rewarded efforts, success, achievement, independence, leisure, material security, self-sufficiency
+            </li>
+            <li>
+                <b>what should be celebrated?</b> Mother/Queen of Pentacles: generous, caring, nurturing, homebody, good business sense, practical, comforting, welcoming, sensible, luxurious
+            </li>
+            <li>
+                <b>what gifts do you offer?</b> Seven of Swords Reversed: confession, conscience, truth revealed
+            </li>
+            <li>
+                <b>what gifts will you receive?</b> Five of Wands: battle, clashing of opinions, argument, playful fighting, clamor
+            </li>
+        </ol>
+        I strongly feel like I'm on a new trajectory where I trust my intuition and ability to get things done. I need to focus on this path and avoid new distractions. I have the evidence of my success all around me. I should celebrate the stable environment I've created. I need to be honest with myself about my limitations while I learn from them and continue to create a life I'm excited to live. I must approach future challenges with curiosity and enthusiasm. They're inevitable, so I might as well have a good mindset when approaching them. Card meanings from <a target="_blank" href="https://labyrinthos.co/blogs/tarot-card-meanings-list/">Labyrinthos</a>.
+    </div>
+</div>
+<div class="container">
+    <div class="toy-flex-item" style="display: flex; align-items: center; flex-direction: column;">
         <h2>July 15, 2026</h2>
         <img src="/graphics/tarot/tarot-july-15-2026.png" alt="a five card tarot spread featuring cards from The Wild Unknown tarot deck">
     </div>
