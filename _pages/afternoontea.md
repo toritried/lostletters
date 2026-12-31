@@ -513,7 +513,16 @@ image: /graphics/teahouse/teacup/takoonsen-lostletters.png
             <img src="/graphics/teahouse/teacup/dessie_teacup_2.png" alt="a magenta teacup with black cat ears and a tail poking out of it" title="Tastes like fur - made by dessie"/>
         </a>
         <a target="_blank" href="https://b1ttersw33t.neocities.org">
-            <img src="/graphics/teahouse/teacup/b1ttersw33t-ButterTea.png" alt="a green and khaki cup sits on top of a small-fountain-like object. there is steam coming out of the cup." title="Tastes astes rich and salty - made by Bitter"/>
+            <img src="/graphics/teahouse/teacup/b1ttersw33t-ButterTea.png" alt="a green and khaki cup sits on top of a small-fountain-like object. there is steam coming out of the cup." title="Tastes rich and salty - made by Bitter"/>
+        </a>
+        <a target="_blank" href="https://pixeldew.nekoweb.org/">
+            <img src="/graphics/teahouse/teacup/pixeldew-butterfly-pink.gif" alt="a pink tea in a clear teacup with a flowering vine wrapped through the handle" title="Tastes like.. Sparkling water: Cucumber rose - made by Aimee"/>
+        </a>
+        <a target="_blank" href="https://pixeldew.nekoweb.org/">
+            <img src="/graphics/teahouse/teacup/pixeldew-glowing-runes-yellow.gif" alt="a stone teacup with a glowing yellow rune" title="Tastes like.. Prosperity rune tea - made by Aimee"/>
+        </a>
+        <a target="_blank" href="https://pixeldew.nekoweb.org/">
+            <img src="/graphics/teahouse/teacup/pixeldew-rainbow-cream-green.png" alt="a light green teacup with a rainbow on it topped with whipped cream" title="Tastes like.. Hot chocolate with too much cream - made by Aimee"/>
         </a>
     </div>
     <br>
